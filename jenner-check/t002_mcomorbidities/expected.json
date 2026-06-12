@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T17:30:00Z",
+  "_captured_run_id": "r_019ebcdebbcf7501b94a8834aea68ca1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote nhout.mdspre_claim_mj (5 rows, 7 columns).",
+    "NOTE: Wrote combinedcomorbidityscore (5 rows, 10 columns).",
+    "NOTE: Wrote nhout.mdspre_claim_com (5 rows, 16 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

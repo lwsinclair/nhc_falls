@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_mmajor_falls",
+  "source_file": "MMAJOR.sas",
+  "source_blob_sha": "f0000508c6573235e8fc41a05219d9666e262479",
+  "source_commit": "37a2c099f90ec880de3ccbbe39578b180a4f7462",
+  "tier": "real_data",
+  "notes": "MMAJOR macro identifies major-injury falls from ICD-9 codes (fractures, dislocations, head injuries, subdural hematomas). Mock inline data with 8 rows covering all injury classes. No edits to macro logic; only added inline DATALINES caller."
+}

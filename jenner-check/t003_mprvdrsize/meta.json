@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_mprvdrsize",
+  "source_file": "MPRVDRSIZE.sas",
+  "source_blob_sha": "2299f2a3dad8fb3c2829c48e5649997091bc534e",
+  "source_commit": "37a2c099f90ec880de3ccbbe39578b180a4f7462",
+  "tier": "real_data",
+  "notes": "MPRVDRSIZE macro classifies nursing home providers as small (<=65), medium (66-105), or large (>105) by CASPER resident count. Mock 9-row dataset with 4 providers covering all three size categories. No logic changes; added inline data and caller."
+}

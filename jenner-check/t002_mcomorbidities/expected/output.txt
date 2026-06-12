@@ -1,0 +1,18 @@
+                                  MCOMORBIDITIES: Charlson-Elixhauser Combined Scores                                   
+
+  Obs  UNIQUEID  COMBINEDSCORE  CHF  DEMENTIA  RENAL  METASTATIC  WTLOSS  ARRHYTHMIA  ANEMIA  HYPERTENSION
+    1         1              7    1         0      0           1       0           0       0             0
+    2         2              4    0         1      1           0       0           0       0             0
+    3         3              0    0         0      0           0       0           1       0             1
+    4         4              1    0         0      0           0       0           1       0             0
+    5         5              3    0         0      0           0       1           0       1             0
+
+                             Distribution of Charlson-Elixhauser Combined Comorbidity Score                             
+
+                                                  The MEANS Procedure
+
+ Variable             N           Mean        Minimum        Maximum
+ -------------------------------------------------------------------
+ combinedscore        5      3.0000000      0.0000000      7.0000000
+ -------------------------------------------------------------------
+

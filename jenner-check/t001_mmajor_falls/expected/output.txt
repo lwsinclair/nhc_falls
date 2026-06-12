@@ -1,0 +1,19 @@
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+majorinjury    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0                      3     37.50            3        37.50
+1                      5     62.50            8       100.00
+                                    MMAJOR: Major Injury Fall Classification Results                                    
+
+  Obs  UNIQUEID  AD_DGNS  MAJORINJURY
+    1         1  82000              1
+    2         2  83500              1
+    3         3  80000              1
+    4         4  8522               1
+    5         5  84500              0
+    6         6  4011               0
+    7         7  42800              0
+    8         8  85010              1
+

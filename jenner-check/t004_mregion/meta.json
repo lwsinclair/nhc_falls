@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_mregion",
+  "source_file": "MREGION.sas",
+  "source_blob_sha": "4b6764f15dd5c00993cae44d24b7752fe3c3f200",
+  "source_commit": "37a2c099f90ec880de3ccbbe39578b180a4f7462",
+  "tier": "real_data",
+  "notes": "MREGION macro maps FIPS state codes to US census regions. Substituted proc import of statecode.csv with inline DATALINES (all 50 states). Adapted region IN-list to zero-padded FIPS format (Jenner put(n,z2.) behavior). Mock 8-row provider dataset covering northeast (CT), midwest (IL), south (TX), west (CA)."
+}

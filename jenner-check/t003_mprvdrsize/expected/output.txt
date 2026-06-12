@@ -1,0 +1,23 @@
+                                       Provider size distribution from MPRVDRSIZE                                       
+
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+prvdrsize    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+l                    2     50.00            2        50.00
+m                    1     25.00            3        75.00
+s                    1     25.00            4       100.00
+                                        MPRVDRSIZE: Provider Size Classification                                        
+
+  Obs  M_PRVDRNUM  CAP_CNSUS_RSDNT_CNT  TRGTDT_YEAR  PRVDRSIZE
+    1  101010                       45         2013  s
+    2  101010                       50         2013  s
+    3  101010                       60         2013  s
+    4  202020                       75         2013  m
+    5  202020                       90         2013  m
+    6  202020                      100         2013  m
+    7  303030                      120         2013  l
+    8  303030                      150         2013  l
+    9  404040                      200         2013  l
+

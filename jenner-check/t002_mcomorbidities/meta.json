@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_mcomorbidities",
+  "source_file": "MCOMORBIDITIES.sas",
+  "source_blob_sha": "b004405958aa006cbe2ebe515cb3893238421708",
+  "source_commit": "37a2c099f90ec880de3ccbbe39578b180a4f7462",
+  "tier": "real_data",
+  "notes": "MCOMORBIDITIES macro computes combined Charlson-Elixhauser comorbidity scores. Condensed to 4-variable ICD array for Jenner compatibility; same weights and logic as the original macro. Mock 5-patient dataset covering CHF, dementia, renal failure, metastatic cancer, weight loss, arrhythmia, anemia, hypertension."
+}

@@ -1,0 +1,47 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA nhout.mdspre_claim_star
+
+
+NOTE: Wrote nhout.mdspre_claim_star (9 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table prvdr_size created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=prvdr_size
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 9 rows from prvdr_size.
+NOTE: Wrote prvdr_size (9 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA prvdr_size
+
+
+NOTE: Read 9 rows from prvdr_size.
+NOTE: Wrote prvdr_size (9 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA prvdr_size
+
+
+NOTE: Read 9 rows from prvdr_size.
+NOTE: Wrote prvdr_size (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table nhout.mdspre_claim_nhsize created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_prvdrsize.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=nhout.mdspre_claim_nhsize
+
+NOTE: PROC PRINT completed: 9 observations printed, 4 variables
